@@ -1,0 +1,162 @@
+[
+    {
+        "question": "what documents are required for kyc",
+        "answer": "Common KYC documents include Aadhaar Card, PAN Card, Passport, Driving License, or Voter ID along with address proof as required by the bank."
+    },
+    {
+        "question": "why is kyc mandatory",
+        "answer": "KYC is mandatory to verify a customer's identity, prevent fraud, money laundering, and comply with banking regulations."
+    },
+    {
+        "question": "what is a savings account",
+        "answer": "A savings account is a bank account designed for securely depositing money while earning interest on the balance."
+    },
+    {
+        "question": "what is a current account",
+        "answer": "A current account is mainly used by businesses and professionals who require frequent transactions. It generally does not offer interest."
+    },
+    {
+        "question": "what is a fixed deposit",
+        "answer": "A Fixed Deposit (FD) is an investment where money is deposited for a fixed period at a fixed interest rate."
+    },
+    {
+        "question": "what is a recurring deposit",
+        "answer": "A Recurring Deposit (RD) allows customers to deposit a fixed amount every month and earn interest over a specified tenure."
+    },
+    {
+        "question": "how to activate internet banking",
+        "answer": "Internet banking can usually be activated through your bank's website, mobile app, ATM, or by visiting a bank branch."
+    },
+    {
+        "question": "how to reset internet banking password",
+        "answer": "You can reset your internet banking password using the 'Forgot Password' option on your bank's website or mobile app after identity verification."
+    },
+    {
+        "question": "what is mobile banking",
+        "answer": "Mobile banking allows customers to access banking services such as fund transfers, balance inquiry, and bill payments through a mobile application."
+    },
+    {
+        "question": "how to check account balance",
+        "answer": "You can check your account balance using mobile banking, internet banking, ATM, UPI apps, SMS banking, or by visiting a bank branch."
+    },
+    {
+        "question": "what is imps",
+        "answer": "IMPS (Immediate Payment Service) is an instant electronic fund transfer system available 24x7."
+    },
+    {
+        "question": "difference between neft and rtgs",
+        "answer": "NEFT is suitable for transfers of any amount, while RTGS is primarily used for high-value transactions, usually ₹2 lakh and above."
+    },
+    {
+        "question": "difference between neft and imps",
+        "answer": "NEFT settles transactions in batches, while IMPS provides instant fund transfers available 24x7."
+    },
+    {
+        "question": "what is rtgs",
+        "answer": "RTGS (Real Time Gross Settlement) is used for high-value fund transfers and processes transactions individually in real time."
+    },
+    {
+        "question": "why did my upi payment fail",
+        "answer": "UPI payments may fail due to poor internet connectivity, incorrect UPI PIN, server issues, insufficient balance, or bank downtime."
+    },
+    {
+        "question": "how to create a upi id",
+        "answer": "Install a UPI-enabled app, link your bank account, verify your mobile number, and create a unique UPI ID."
+    },
+    {
+        "question": "how to change upi pin",
+        "answer": "Open your UPI app, select your bank account, choose the option to change the UPI PIN, verify with your debit card details, and set a new PIN."
+    },
+    {
+        "question": "i forgot my upi pin",
+        "answer": "You can reset your UPI PIN using your debit card details through your UPI application."
+    },
+    {
+        "question": "what is a debit card",
+        "answer": "A debit card allows you to make purchases and withdraw cash directly from your bank account."
+    },
+    {
+        "question": "what is a credit card",
+        "answer": "A credit card allows you to borrow money from the bank up to an approved credit limit and repay it later."
+    },
+    {
+        "question": "difference between debit card and credit card",
+        "answer": "A debit card uses your own bank balance, while a credit card allows borrowing from the bank within a credit limit."
+    },
+    {
+        "question": "my debit card is lost",
+        "answer": "Immediately block your debit card using your banking app, internet banking, customer care, or by contacting your bank branch."
+    },
+    {
+        "question": "my credit card is stolen",
+        "answer": "Immediately block your credit card, report it to the bank, and request a replacement card."
+    },
+    {
+        "question": "what is cvv",
+        "answer": "CVV (Card Verification Value) is the 3-digit security code printed on the back of most debit and credit cards."
+    },
+    {
+        "question": "what is otp",
+        "answer": "OTP (One-Time Password) is a temporary security code used to verify banking transactions and logins."
+    },
+    {
+        "question": "should i share otp",
+        "answer": "No. Never share your OTP with anyone, including people claiming to be bank employees."
+    },
+    {
+        "question": "what is phishing",
+        "answer": "Phishing is a cyberattack where fraudsters trick users into revealing banking credentials through fake emails, websites, or messages."
+    },
+    {
+        "question": "how to report banking fraud",
+        "answer": "Immediately contact your bank's customer support, block affected cards or accounts, and report the incident to the national cybercrime portal."
+    },
+    {
+        "question": "what is a credit score",
+        "answer": "A credit score is a numerical value that reflects your creditworthiness based on your borrowing and repayment history."
+    },
+    {
+        "question": "what is emi",
+        "answer": "EMI (Equated Monthly Installment) is the fixed monthly payment made towards repayment of a loan."
+    },
+    {
+        "question": "how to apply for a personal loan",
+        "answer": "You can apply for a personal loan through your bank's website, mobile app, or branch by submitting identity, income, and employment documents."
+    },
+    {
+        "question": "what is digital rupee",
+        "answer": "The Digital Rupee (e₹) is India's Central Bank Digital Currency (CBDC) issued by the Reserve Bank of India."
+    },
+    {
+        "question": "what is a digital wallet",
+        "answer": "A digital wallet stores payment information electronically and allows users to make online and offline payments."
+    },
+    {
+        "question": "what is fintech",
+        "answer": "FinTech (Financial Technology) refers to technology-driven financial services such as digital payments, online lending, mobile banking, and investment platforms."
+    },
+    {
+        "question": "what is net banking",
+        "answer": "Net banking, also known as internet banking, allows customers to perform banking activities online through a secure website."
+    },
+    {
+        "question": "how to update mobile number in bank account",
+        "answer": "You can update your registered mobile number through internet banking, a bank ATM, or by visiting your bank branch with valid identification."
+    },
+    {
+        "question": "how to update aadhaar in bank account",
+        "answer": "You can update your Aadhaar details through your bank's branch, internet banking, or mobile banking if the service is available."
+    },
+    {
+        "question": "how to close a bank account",
+        "answer": "Visit your bank branch, submit an account closure request, return unused cheque books and cards if required, and withdraw the remaining balance."
+    },
+    {
+        "question": "what is minimum balance",
+        "answer": "Minimum balance is the least amount of money that must be maintained in certain bank accounts to avoid penalty charges."
+    },
+    {
+        "question": "what is rbi",
+        "answer": "The Reserve Bank of India (RBI) is India's central bank responsible for regulating banks, issuing currency, managing monetary policy, and maintaining financial stability."
+    }
+]
