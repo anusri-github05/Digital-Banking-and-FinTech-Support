@@ -147,20 +147,6 @@ Never upload your `.env` file to GitHub.
 
 ---
 
-## 📸 Screenshots
-
-You can add screenshots of the application here.
-
-Example:
-
-```
-screenshots/
-    home.png
-    chat.png
-```
-
----
-
 ## Author
 
 **Anusri J R**
